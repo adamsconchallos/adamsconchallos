@@ -1,6 +1,7 @@
 ---
 title: "Hola!"
 pagetitle: "Adams Ceballos-Concha"
+description-meta: "Applied economist studying incentives, decisions, and market outcomes through causal inference, economic modeling, and computational experiments."
 main-photo: "img/my_image1.jpg"
 title-block-banner: "#671130"
 format:
@@ -26,8 +27,9 @@ links:
 
 ::: {.g-col-12 .g-col-sm-6}
 
-I am a **postdoctoral associate** at the University of Florida’s Institute of Food and Agricultural Sciences ([IFAS](https://ifas.ufl.edu/)).
-I use **causal inference**, **spatial analysis**, and **survey-based methods** to evaluate how environmental and regulatory policies shape behavior across space and time. My work links policy design to outcomes in **compliance**, **economic performance**, and **resource conservation**.
+I am an **applied economist** studying how incentives, information, and uncertainty shape decisions by firms and individuals. My research combines **causal inference**, **economic modeling**, and **computational experiments** to examine market interactions and policy effects. I also investigate how experiments with **large language models** can help researchers formulate testable economic conjectures.
+
+I am currently a **postdoctoral associate** at the University of Florida's Institute of Food and Agricultural Sciences ([IFAS](https://ifas.ufl.edu/)). Much of my empirical work draws on fisheries and aquaculture to study firm behavior, externalities, and responses to economic and environmental change.
 
 :::{.callout-tip}
 ### Awards
@@ -43,7 +45,7 @@ International Institute of Fisheries Economics & Trade, Tórshavn, Faroe Islands
 
 :::{.callout-note collapse="false"}
 ### New on the Blog  →  
-Reflections on marine economics, policy, and data analysis in my [latest posts](/blog/).
+Notes on economics, research methods, and computational tools in my [latest posts](/blog/).
 :::
 
 :::
@@ -66,7 +68,7 @@ Reflections on marine economics, policy, and data analysis in my [latest posts](
 
 ::: {.g-col-12 .g-col-sm-12}
 
-**Current focus.** Evaluation of **boating and fishery policies** in Florida’s Nature Coast and the Florida Keys under the [**NOAA RESTORE Act**](https://restoreactscienceprogram.noaa.gov/projects/seagrass-conservation-on-floridas-nature-coast), integrating survey and spatial data to quantify local economic and environmental impacts. Collaboration with the **Florida Fish and Wildlife Conservation Commission** on the evaluation of [**Marine Protected Areas**](https://myfwc.com/research/saltwater/wdr/).
+**Current applications.** Evaluation of **boating and fishery policies** in Florida’s Nature Coast and the Florida Keys under the [**NOAA RESTORE Act**](https://restoreactscienceprogram.noaa.gov/projects/seagrass-conservation-on-floridas-nature-coast), integrating survey and spatial data to quantify local economic and environmental impacts. Collaboration with the **Florida Fish and Wildlife Conservation Commission** on the evaluation of [**Marine Protected Areas**](https://myfwc.com/research/saltwater/wdr/).
 
 **Prior work.** Commercial fishery responses to [**harmful algal blooms**](https://blogs.ifas.ufl.edu/news/2021/08/02/uf-economic-report-details-select-marine-industry-and-tourism-impacts-from-2018-red-tide-event/) in the Gulf of Mexico; policy design for **aquaculture adoption** in Chile.
 

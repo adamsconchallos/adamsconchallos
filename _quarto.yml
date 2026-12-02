@@ -1,7 +1,7 @@
 # website settings
 website:
   title: "Adams Ceballos-Concha"                               
-  description: "Postdoctoral researcher in marine and aquaculture economics; current work on seagrass conservation, property rights, and industry governance."
+  description: "Applied economist studying incentives, decisions, and market outcomes through causal inference, economic modeling, and computational experiments."
   image: img/my_image1.jpg
   favicon: img/favicon.png
   site-url: "https://www.adamsceballos.com"

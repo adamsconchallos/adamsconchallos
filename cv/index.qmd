@@ -1,13 +1,12 @@
 ---
 title: About me
+description-meta: "Applied economist working on causal inference, market interactions, firm behavior, and computational experiments. Research, experience, and education."
 date: 2026-11-18
 ---
 
-I am a Postdoctoral Associate at the University of Florida's [Institute of Food and Agricultural Sciences](https://ifas.ufl.edu/about-us/).
-I am an applied economist.
-I study how trade, regulation, and environmental change shape firm behavior and market outcomes in food and natural resource industries.
-My research connects international trade and agricultural policy with producer adaptation, seafood supply chains, and the economic resilience of coastal communities.
-It generates evidence for industry and public decision-makers.
+I am an applied economist studying how incentives, information, and uncertainty shape decisions by firms and individuals. My research combines causal inference, economic modeling, and computational experiments to examine market interactions and policy effects. I also investigate how experiments with large language models can help researchers formulate testable economic conjectures.
+
+I am currently a Postdoctoral Associate at the University of Florida's [Institute of Food and Agricultural Sciences](https://ifas.ufl.edu/about-us/). My empirical work in fisheries and aquaculture examines firm behavior, market spillovers, trade, and environmental externalities, using administrative records, surveys, and spatial data.
 
 **Contact.** [aceballos@ufl.edu](mailto:aceballos@ufl.edu) · [linkedin.com/in/AdamsCeballos](https://www.linkedin.com/in/adams-ceballos-concha-0403633a/) · PO Box 110240, McCarty B 2120, Gainesville, FL 32611-0240
 

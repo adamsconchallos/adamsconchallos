@@ -1,5 +1,6 @@
 ---
 title: "Research"
+description-meta: "Research on causal inference, market spillovers, firm behavior, and economic conjectures from experiments with large language models."
 listing:
   - id: articles
     contents: "articles/*/index.qmd"
@@ -27,7 +28,9 @@ include-back-link: false
 toc-location: right
 ---
 
-My research explores the dynamics of marine resource industries, particularly aquaculture and fisheries. I investigate how property rights structure affects industry composition, water quality, local governance, and environmental/social outcomes. My research aims to inform policies for sustainable marine resource management, considering the growing reliance on oceans for food and energy. {{< ai blank-just-to-add-ai-dependency-to-this-page >}}
+I study how incentives, ownership, and market connections shape decisions and the effects of policy. My work combines causal inference and economic modeling to examine firm behavior, spillovers, and responses to uncertainty. I also investigate how controlled experiments with large language models can help researchers formulate testable economic conjectures.
+
+Fisheries and aquaculture provide empirical settings for this agenda, linking firms' decisions to prices, trade, and environmental externalities. My publications examine spillover bias in synthetic control methods, ownership and disease externalities, and the effects of trade costs and shocks. {{< ai blank-just-to-add-ai-dependency-to-this-page >}}
 
 
 
